@@ -5,10 +5,10 @@ An interactive 2-page sales dashboard built in Microsoft Excel using a multi-tab
 ## Dashboard Preview
 
 ### Page 1: Sales Overview
-![Sales Overview](screenshots/sales-overview.png)
+![Sales Overview](sales-analysis-excel-dashboard/screenshots/sales-overview.png)
 
 ### Page 2: Product & Customer Analysis
-![Product and Customer Analysis](screenshots/product-customer-analysis.png)
+![Product and Customer Analysis](sales-analysis-excel-dashboard/screenshots/product-customer-analysis.png)
 
 ## Project Overview
 
